@@ -25,7 +25,7 @@ module MyRailsApplication
             messages << data
           end
         end
-        client.main_loop
+        client.main_loop # be careful, this never returns. That's why you need to thread.
       end
       t.abort_on_exception = true # will notify us if an exception happens
 
