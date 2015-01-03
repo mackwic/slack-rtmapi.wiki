@@ -7,5 +7,5 @@ Topics:
 
 1. How-to Dead simple
 
-    1.1 Dead simple rails integration
+    1.1 [Dead simple Rails integration](https://github.com/mackwic/slack-rtmapi/wiki/Dead-Simple:-rails-integration)
 
